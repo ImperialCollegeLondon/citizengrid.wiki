@@ -1,7 +1,3 @@
-#CitizenGrid#
-
-##Getting Started##
-
 ###Prerequisites###
 
 ###Getting the Code###
