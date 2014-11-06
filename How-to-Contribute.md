@@ -1,4 +1,4 @@
-Thanks for showing interest in contributing in the project. There are different ways you can contribute in project by:
+Thanks for showing interest in contributing in the project. There are different ways you can contribute in the project by:
 
 1. Reporting Errors and Bugs
 
