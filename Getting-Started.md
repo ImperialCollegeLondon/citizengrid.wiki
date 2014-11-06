@@ -47,19 +47,20 @@ Set Different setting variables such as ALLOWED HOST, ADMINS, DEFAULT_FROM_EMAIL
 
 ###DB Setup###
 For Sqlite database setup:
-python manage.py migrate
-Once database file is created, need to insert applications possible branches, categories and subcategories in respective files.  The example branches, categories and subcategories can be entered in the database using the following command.
+
+>> python manage.py migrate
+
+Once database file is created, one need to insert applications possible branches, categories and subcategories in respective files.  The example branches, categories and subcategories can be entered in the database using the following command.
 
 >> cd CitizenGrid/prototype-citizengrid/
 
 >> python manage.py dbshell
 
-sqlite>> LOAD DATA INFILE ‘./dbsetup/citizengrid_branch.csv' INTO TABLE citizengrid_branch FIELDS TERMINATED BY '\t' LINES TERMINATED BY '\n';
+sqlite >> LOAD DATA INFILE ‘./dbsetup/citizengrid_branch.csv' INTO TABLE citizengrid_branch FIELDS TERMINATED BY '\t' LINES TERMINATED BY '\n';
 
->> LOAD DATA INFILE ‘./dbsetup/citizengrid_category.csv' INTO TABLE citizengrid_category FIELDS TERMINATED BY '\t' LINES TERMINATED BY '\n';
+sqlite >> LOAD DATA INFILE ‘./dbsetup/citizengrid_category.csv' INTO TABLE citizengrid_category FIELDS TERMINATED BY '\t' LINES TERMINATED BY '\n';
 
->>mysql>> LOAD DATA INFILE ‘./citizengrid_subcategory.csv' INTO TABLE citizengrid_subcategory FIELDS TERMINATED BY '\t' LINES TERMINATED BY '\n';
-
+sqlite >> LOAD DATA INFILE ‘./citizengrid_subcategory.csv' INTO TABLE citizengrid_subcategory FIELDS TERMINATED BY '\t' LINES TERMINATED BY '\n';
 
 For MySQL and PostgreSQL, have a look on advance setting on this page.
 
@@ -75,7 +76,7 @@ This command run CitizenGrid server on http://localhost:8080
 
 If you’re going to use PostgreSQL or MySQL, make sure you’ve created a database before the DB setup. Do that with “CREATE DATABASE database_name;” within your database’s interactive prompt. For example, in MySQL:
 
-MySQL > CREATE DATABASE database_name -u username -p password;
+MySQL >> CREATE DATABASE database_name -u username -p password;
 
 
 If you’re using SQLite, you don’t need to create anything beforehand - the database file will be created automatically when it is needed.
