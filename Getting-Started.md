@@ -12,7 +12,7 @@ git clone https://github.com/ImperialCollegeLondon/citizengrid.git CitizenGrid
 ###Download Dependencies ###
 Install following additional packages.
 
-sudo pip install djangorestframework
+sudo pip install djangorestframework [JMS: pip install djangorestframework==2.4.4 to get correct version]
 
 sudo pip install markdown
 
