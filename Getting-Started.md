@@ -72,7 +72,7 @@ For MySQL and PostgreSQL, have a look on advance setting on this page.
 
 >> python manage.py runserver
 
-This command run CitizenGrid server on http://localhost:8080
+This command run CitizenGrid server on http://localhost:8000
 
 ###Advance Settings###
 
@@ -85,8 +85,3 @@ If you’re using SQLite, you don’t need to create anything beforehand - the d
 
 ###Frequently Encountered Errors###
 
-If _python manage.py migrate_
-
-returns django.db.utils.OperationalError: table "nyt_settings" already exists
-
-delete the sqlite database file and try again.
