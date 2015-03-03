@@ -84,5 +84,5 @@ MySQL >> CREATE DATABASE database_name -u username -p password;
 If you’re using SQLite, you don’t need to create anything beforehand - the database file will be created automatically when it is needed.
 
 ###Frequently Encountered Errors###
-Updated soon!
+
 [JMS] python manage.py migrate returns django.db.utils.OperationalError: table "nyt_settings" already exists
