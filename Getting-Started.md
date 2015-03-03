@@ -28,7 +28,7 @@ sudo pip install django_nyt
 
 sudo pip install django-password_reset
 
-sudo pip install PIL
+sudo pip install PIL **[JMS: this didn't work]**
 
 sudo pip install python-dev
 
