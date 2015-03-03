@@ -85,3 +85,4 @@ If you’re using SQLite, you don’t need to create anything beforehand - the d
 
 ###Frequently Encountered Errors###
 Updated soon!
+[JMS] python manage.py migrate returns django.db.utils.OperationalError: table "nyt_settings" already exists
