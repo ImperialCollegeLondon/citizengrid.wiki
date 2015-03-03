@@ -12,7 +12,7 @@ git clone https://github.com/ImperialCollegeLondon/citizengrid.git CitizenGrid
 ###Download Dependencies ###
 Install following additional packages.
 
-sudo pip install djangorestframework [JMS: pip install djangorestframework==2.4.4 to get correct version]
+sudo pip install djangorestframework **[JMS: pip install djangorestframework==2.4.4 to get correct version]**
 
 sudo pip install markdown
 
@@ -56,7 +56,7 @@ Once database file is created, one need to insert applications possible branches
 
 >> python manage.py dbshell
 
-[JMS: don't think 'load data infile' is valid in sqlite? How about .import <from_file> <to_table>?]
+**[JMS: don't think 'load data infile' is valid in sqlite? How about .import <from_file> <to_table>?]**
 
 sqlite >> LOAD DATA INFILE ‘./dbsetup/citizengrid_branch.csv' INTO TABLE citizengrid_branch FIELDS TERMINATED BY '\t' LINES TERMINATED BY '\n';
 
@@ -85,4 +85,8 @@ If you’re using SQLite, you don’t need to create anything beforehand - the d
 
 ###Frequently Encountered Errors###
 
-[JMS] python manage.py migrate returns django.db.utils.OperationalError: table "nyt_settings" already exists
+If _python manage.py migrate_
+
+returns django.db.utils.OperationalError: table "nyt_settings" already exists
+
+delete the sqlite database file and try again.
