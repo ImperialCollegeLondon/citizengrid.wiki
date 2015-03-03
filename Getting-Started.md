@@ -28,9 +28,9 @@ sudo pip install django_nyt
 
 sudo pip install django-password_reset
 
-sudo pip install PIL **[JMS: this didn't work]**
+sudo pip install PIL **[JMS needed pillow not PIL]**
 
-sudo pip install python-dev
+sudo pip install python-dev **[JMS can't do]**
 
 sudo pip install python-numpy
 
