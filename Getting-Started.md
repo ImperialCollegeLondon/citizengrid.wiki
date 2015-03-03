@@ -55,6 +55,7 @@ Once database file is created, one need to insert applications possible branches
 >> cd CitizenGrid/prototype-citizengrid/
 
 >> python manage.py dbshell
+[JMS: don't think 'load data infile' is valid in sqlite? How about .import <from_file> <to_table>?]
 
 sqlite >> LOAD DATA INFILE ‘./dbsetup/citizengrid_branch.csv' INTO TABLE citizengrid_branch FIELDS TERMINATED BY '\t' LINES TERMINATED BY '\n';
 
