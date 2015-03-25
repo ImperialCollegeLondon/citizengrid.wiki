@@ -11,6 +11,7 @@ git clone https://github.com/ImperialCollegeLondon/citizengrid.git CitizenGrid
 
 ###Download Dependencies ###
 Install following additional packages.
+
 [**NOTE**: if you are installing on OSX, and get this error 
 
 ```
