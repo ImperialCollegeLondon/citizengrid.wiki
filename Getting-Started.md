@@ -13,13 +13,15 @@ git clone https://github.com/ImperialCollegeLondon/citizengrid.git CitizenGrid
 Install following additional packages.
 [**NOTE**: if you are installing on OSX, and get this error 
 
-"""
+```
 clang: error: unknown argument: '-mno-fused-madd' [-Wunused-command-line-argument-hard-error-in-future]
-""""
+```
  you may need to run pip as follows: 
-"""
+
+```
 ARCHFLAGS=-Wno-error=unused-command-line-argunt-hard-error-in-future pip install some_module
-"""
+```
+
 ]
 
 sudo pip install djangorestframework **[JMS: pip install djangorestframework==2.4.4 to get correct version]**
