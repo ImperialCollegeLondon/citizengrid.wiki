@@ -43,7 +43,7 @@ sudo pip install boto
 sudo pip install Pillow
 
 ###Initial Settings###
-Set Different setting variables such as ALLOWED HOST, ADMINS, DEFAULT_FROM_EMAIL, EMAIL_PORT, MANAGERS, TIME ZONE, LANGUAGE CODE, MEDIA ROOT, MEDIA URL, etc. in CitizenGrid/prototype-citizengrid/citizengrid/settings.py
+Set Different setting variables such as ALLOWED HOST, ADMINS, DEFAULT_FROM_EMAIL, EMAIL_PORT, MANAGERS, TIME ZONE, MEDIA_ROOT, MEDIA_URL, etc. in dashboard/citizengrid/settings/base.py
 
 ###DB Setup###
 For Sqlite database setup:
@@ -65,6 +65,8 @@ sqlite >> LOAD DATA INFILE ‘./dbsetup/citizengrid_category.csv' INTO TABLE cit
 sqlite >> LOAD DATA INFILE ‘./citizengrid_subcategory.csv' INTO TABLE citizengrid_subcategory FIELDS TERMINATED BY '\t' LINES TERMINATED BY '\n';
 
 For MySQL and PostgreSQL, have a look on advance setting on this page.
+
+After setting up the database, change the database settings in dashboard/citizengrid/settings/dev.py to whatever suites your db engine, db name, username, and password. 
 
 ###Deployment on Local Server###
 
