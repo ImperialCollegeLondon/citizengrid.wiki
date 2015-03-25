@@ -30,7 +30,7 @@ sudo pip install django-password_reset
 
 sudo pip install PIL **[JMS needed pillow not PIL]**
 
-sudo pip install python-dev **[JMS can't do]**
+sudo pip install python-dev **[JMS can't do]** **[should this be apt-get]**
 
 sudo pip install python-numpy
 
@@ -84,4 +84,3 @@ MySQL >> CREATE DATABASE database_name -u username -p password;
 If you’re using SQLite, you don’t need to create anything beforehand - the database file will be created automatically when it is needed.
 
 ###Frequently Encountered Errors###
-
