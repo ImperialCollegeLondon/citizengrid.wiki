@@ -24,7 +24,7 @@ https://cyberlab.doc.ic.ac.uk:55443/contact
 
 * Create a new Citizen science application from scratch. Use Boinc (https://boinc.berkeley.edu) or Pyboss (http://pybossa.com).
 
-* Contribute in other Citizen Cyberlab Projects:
+**Contribute in other Citizen Cyberlab Projects**
 Remix it with RedWire challenge
 
 Game programming is so fragile that most new games get written from scratch, again and again. That’s why we’ve created RedWire, a new game engine that let’s you pull games apart into atoms and stitch them back together in novel ways. The game engine is completely open source, as are the games written on it. It’s a fantastic way to make new citizen science games quickly. 
