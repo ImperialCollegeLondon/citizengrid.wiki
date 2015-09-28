@@ -1,7 +1,6 @@
 # Code and Design for the Citizen Science
 
-
-## Hackday Challenge (Prize £50 Amazon Voucher)
+### Hackday Challenge (Prize £50 Amazon Voucher)
 
 
 **1. A demo application uses boinc server and client, which could be host on CitizenGrid.**
