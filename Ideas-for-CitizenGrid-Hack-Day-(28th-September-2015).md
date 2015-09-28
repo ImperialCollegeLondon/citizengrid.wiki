@@ -9,7 +9,7 @@
 
  https://boinc.berkeley.edu/trac/wiki/VmServer
 
-**2. Design and deploy a citizen-science educational game on CitizenGrid. ** 
+**2. Design and deploy a citizen-science educational game on CitizenGrid.**
 
 **3. Design an educational game using Redwire and and deploy using CitizenGrid on a OpenStack or EC2 Server.**
 
